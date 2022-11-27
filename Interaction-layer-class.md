@@ -7,9 +7,16 @@ on_Interaction(body, target):
 Getting a target's object type first, there is currently 4 for of them:
 
 0 - Door - expecting to execute player teleport or just open the door, they could be locked tho 
-1 - NPC - expecting to start dialogue line, if not hostile. If interacting with dead NPCs may open his inventory when we'll make that inventory XD \n
-2 - Container - expects to open an container with items \n
-3 - HasEffect - casts effect on player that ones that being added in singleton Effects.gd. EffectObject have "magnitude" parameter that works as multiplier for base effect numbers. \n
+
+
+1 - NPC - expecting to start dialogue line, if not hostile. If interacting with dead NPCs may open his inventory when we'll make that inventory XD 
+
+
+2 - Container - expects to open an container with items 
+
+
+3 - HasEffect - casts effect on player that ones that being added in singleton Effects.gd. EffectObject have "magnitude" parameter that works as multiplier for base effect numbers. 
+
 
 How to add new object???
 
