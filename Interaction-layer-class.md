@@ -53,7 +53,8 @@ It is done. Let's now write quick effect for that.
 
 I added new type for Effect object called TELEPORT. 
 
-![Uploading Wiki 5.png…]()
+![Wiki 5](https://user-images.githubusercontent.com/45656368/204164425-cfa48361-b981-4b63-971b-e70fa292496f.png)
+
 
 
 How I can chose it in editor. I want this teleport to lead in our new village, so I'm adding new var for export that points out to village scene.
