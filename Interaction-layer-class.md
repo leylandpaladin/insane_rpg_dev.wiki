@@ -57,7 +57,7 @@ I added new type for Effect object called TELEPORT.
 
 
 
-How I can chose it in editor. I want this teleport to lead in our new village, so I'm adding new var for export that points out to village scene.
+Now I can chose it in editor. I want this teleport to lead in our new village, so I'm adding new var for export that points out to village scene.
 
 
 ![wiki 6 1](https://user-images.githubusercontent.com/45656368/204164162-4f4970dc-8f8a-4c1a-aaba-f44ae5870304.png)
