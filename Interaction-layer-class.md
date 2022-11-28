@@ -76,7 +76,7 @@ Now in interaction layer:
 
 I made another match check for 0 (teleport effect).
 
-So thats how we built reusable teleporter... place in anywhere and it will do the same.
+So thats how we built reusable teleporter... place it anywhere and it will do the same.
 It will also work if you attach teleport effect to another object. 
 
 
